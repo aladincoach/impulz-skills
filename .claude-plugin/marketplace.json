@@ -1,0 +1,16 @@
+{
+  "name": "impulz-skills",
+  "description": "Marketplace du plugin de coaching Impulz.",
+  "owner": {
+    "name": "Impulz"
+  },
+  "plugins": [
+    {
+      "name": "impulz-skills",
+      "source": "./",
+      "version": "0.2.0",
+      "description": "Skills de coaching Impulz pour entrepreneurs (format ouvert Agent Skills) : idéation, étude de marché, concurrence, segmentation, persona, parcours client, entretiens découverte, modèle économique, MVP, landing page, pitch et pitch deck.",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}
