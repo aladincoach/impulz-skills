@@ -61,6 +61,8 @@ Une fois installés, décrivez simplement votre besoin (« aide-moi à segmenter
 
 Par défaut, un skill livre une page interactive : publiée en privé si votre agent sait publier des pages (artefact de Claude par exemple), sinon écrite dans un fichier HTML local. Demandez « en markdown » ou ajoutez `--format md` pour un résultat en texte. Les documents que vous fournissez sont lus par le modèle de votre agent, avec votre compte : n'y mettez que ce que vous êtes autorisé à partager.
 
+**Confidentialité** : le plugin ne collecte ni ne transmet aucune donnée. Voir la [politique de confidentialité (Privacy)](PRIVACY.md).
+
 Ces skills aident à réfléchir ; ils ne remplacent ni un avis juridique, ni un avis financier, ni la validation auprès de vrais clients.
 
 ## Licence et citation
